@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset='UTF-8'>
+  <title>Electron Browser</title>
+  <link rel='stylesheet' href='styles.css'>
+</head>
+<body>
+  <div id='controls'>
+    <button onclick='addTab()'>➕ New Tab</button>
+    <button onclick='shareTab()'>4e4 Share Tab</button>
+    <button onclick='summarizeTab()'>4dd Summarize</button>
+    <select id='profile-select' onchange='switchProfile()'>
+      <option value='guest'>Guest</option>
+      <option value='user1'>User 1</option>
+    </select>
+  <input id='search' type='text' placeholder='Search or enter URL'>
+  <button id='go-btn'>Go</button>
+  </div>
+  <div id='tab-bar'></div>
+  <div id='tabs'></div>
+  <div id='summary-box' style='display:none;'></div>
+  <script src='renderer.js'></script>
+</body>
+</html>
